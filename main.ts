@@ -1,4 +1,5 @@
 // One Image: The Cat Is Innocent
+// Keep the clue colour loud so the quiet culprit reads at a glance.
 // A tiny self-contained rasterizer that paints a single poster-style
 // scene and writes it as a 1024x1024 PNG. No randomness anywhere:
 // every shape sits at a fixed coordinate, so each run is identical.
